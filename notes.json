@@ -1,1 +1,9 @@
-[]
+[
+    {
+        "slug": "building-a-billing-platform",
+        "title": "Building a billing platform that handles real money (and threat-modelling it)",
+        "date": "2026-12-11",
+        "excerpt": "A self-hosted billing service for my hosting clients: why the hard parts were idempotency and distrust, and what threat-modelling my own production app turned up.",
+        "tags": ["Backend", "AppSec", "Payments", "TypeScript", "Postgres"]
+    }
+]

@@ -35,8 +35,12 @@
 
     // Each note file opens with its own H1 so it reads as a standalone document,
     // but the page already renders the title — drop the duplicate.
+    // Also drop a YAML front-matter block, so notes written for Jekyll-style
+    // blogs render cleanly; notes.json is the source of the metadata.
     function stripLeadingTitle(markdown) {
-        return markdown.replace(/^﻿?\s*#\s+[^\n]*(?:\r?\n\s*)*/, '');
+        return markdown
+            .replace(/^﻿?---\r?\n[\s\S]*?\r?\n---[ \t]*(?:\r?\n|$)/, '')
+            .replace(/^﻿?\s*#\s+[^\n]*(?:\r?\n\s*)*/, '');
     }
 
     function readingTime(markdown) {

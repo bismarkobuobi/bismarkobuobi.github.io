@@ -674,6 +674,27 @@ main {
     height: auto;
 }
 
+.prose table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    border-collapse: collapse;
+    font-size: 0.95em;
+}
+
+.prose th,
+.prose td {
+    padding: 0.5rem 1rem 0.5rem 0;
+    border-bottom: 1px solid var(--rule);
+    text-align: left;
+    vertical-align: top;
+}
+
+.prose th {
+    font-weight: 600;
+    border-bottom-color: var(--rule-strong);
+}
+
 /* --------------------------------------------------------------------------
    9. Contact & footer
    -------------------------------------------------------------------------- */
