@@ -4,14 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Projects — Bismark Obuobi</title>
-<meta name="description" content="Personal projects by Bismark Obuobi — security tools built from scratch: port scanning, one-time passwords, JWTs, a WAF, intrusion detection and more.">
+<meta name="description" content="Personal projects by Bismark Obuobi: a log anomaly detector, a distributed cache, a financial ledger engine, a distributed rate limiter, and security tools built from scratch.">
 <meta name="author" content="Bismark Obuobi">
 <meta name="theme-color" content="#f4f1e9">
 <link rel="canonical" href="https://bismarkobuobi.com/projects.html">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://bismarkobuobi.com/projects.html">
 <meta property="og:title" content="Projects — Bismark Obuobi">
-<meta property="og:description" content="Security tools built from scratch, then broken on purpose.">
+<meta property="og:description" content="Backend, distributed-systems and security projects, built from scratch.">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
 <link rel="alternate icon" href="icons/favicon.png">
@@ -58,8 +58,9 @@
         <div class="container">
             <h1 class="page-title">Projects</h1>
             <p class="page-lede">
-                Personal projects, mostly security tools built from scratch so I understand
-                how they work, and then broken on purpose. Client work is under
+                Personal projects: backend and distributed systems built for correctness
+                under failure, and security tools built from scratch so I understand how
+                they work. Work for employers and clients is under
                 <a class="link" href="index.html#experience">Experience</a>.
             </p>
         </div>
@@ -87,7 +88,53 @@
 
                 <article class="entry">
                     <div class="entry-top">
-                        <h2 class="entry-title"><a href="https://github.com/kev-69/port-sentinel" target="_blank" rel="noopener noreferrer">Port Scanner and Service Fingerprinter</a></h2>
+                        <h2 class="entry-title"><a href="https://github.com/kev-69/authwatch" target="_blank" rel="noopener noreferrer">authwatch</a> &middot; Log analysis and anomaly detection</h2>
+                    </div>
+                    <p class="entry-desc">Streams nginx, SSH auth.log and WAF JSON logs into one event schema in time-partitioned PostgreSQL, with per-IP timelines. Detects brute force (sliding window), password spraying (HyperLogLog), heavy hitters (Count-Min Sketch), EWMA/z-score anomalies and impossible travel, with deduplicated alerts tuned on false-positive rates.</p>
+                    <div class="tag-row"><span class="tag">Node.js</span><span class="tag">PostgreSQL</span><span class="tag">Prometheus</span></div>
+                </article>
+
+                <article class="entry">
+                    <div class="entry-top">
+                        <h2 class="entry-title"><a href="https://github.com/kev-69/cachemesh" target="_blank" rel="noopener noreferrer">cachemesh</a> &middot; Distributed in-memory cache</h2>
+                    </div>
+                    <p class="entry-desc">Distributes keys across multiple nodes and replicates data so frequently accessed entries stay available. Recovers from node failures, so the cluster keeps serving requests as nodes crash and rejoin.</p>
+                    <div class="tag-row"><span class="tag">TypeScript</span><span class="tag">Node.js</span></div>
+                </article>
+
+                <article class="entry">
+                    <div class="entry-top">
+                        <h2 class="entry-title"><a href="https://github.com/kev-69/ledgercore" target="_blank" rel="noopener noreferrer">ledgercore</a> &middot; Financial ledger engine</h2>
+                        <span class="status">In progress</span>
+                    </div>
+                    <p class="entry-desc">A ledger that records money movements, maintains account balances and rejects invalid transactions, engineered so balances stay consistent under concurrent requests and system failures.</p>
+                    <div class="tag-row"><span class="tag">TypeScript</span><span class="tag">Node.js</span></div>
+                </article>
+
+                <article class="entry">
+                    <div class="entry-top">
+                        <h2 class="entry-title"><a href="https://github.com/kev-69/limitmesh" target="_blank" rel="noopener noreferrer">limitmesh</a> &middot; Distributed rate limiter</h2>
+                        <span class="status">In progress</span>
+                    </div>
+                    <p class="entry-desc">Enforces request limits consistently across multiple application servers, with policies managed centrally and configuration changes propagated to every server in real time.</p>
+                    <div class="tag-row"><span class="tag">TypeScript</span><span class="tag">Node.js</span></div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-head">
+                <h2 class="section-title">Security tools</h2>
+            </div>
+
+            <div class="entries">
+
+                <article class="entry">
+                    <div class="entry-top">
+                        <h3 class="entry-title"><a href="https://github.com/kev-69/port-sentinel" target="_blank" rel="noopener noreferrer">Port Scanner and Service Fingerprinter</a></h3>
                         <span class="status">In progress</span>
                     </div>
                     <p class="entry-desc">A CLI that finds open TCP ports on a host or CIDR range and identifies the service from its banner.</p>
@@ -96,7 +143,7 @@
 
                 <article class="entry">
                     <div class="entry-top">
-                        <h2 class="entry-title">TOTP/HOTP Authenticator (RFC 4226 / 6238)</h2>
+                        <h3 class="entry-title">TOTP/HOTP Authenticator (RFC 4226 / 6238)</h3>
                         <span class="status">In progress</span>
                     </div>
                     <p class="entry-desc">One-time password codes built straight from the RFCs, the same kind your authenticator app shows.</p>
@@ -105,7 +152,7 @@
 
                 <article class="entry">
                     <div class="entry-top">
-                        <h2 class="entry-title">JWT Library, Then Break It</h2>
+                        <h3 class="entry-title">JWT Library, Then Break It</h3>
                         <span class="status">In progress</span>
                     </div>
                     <p class="entry-desc">A JSON Web Token library written from scratch, then attacked with the mistakes real libraries have shipped.</p>
@@ -114,7 +161,7 @@
 
                 <article class="entry">
                     <div class="entry-top">
-                        <h2 class="entry-title">Password Storage and Credential-Stuffing Defense Lab</h2>
+                        <h3 class="entry-title">Password Storage and Credential-Stuffing Defense Lab</h3>
                         <span class="status">In progress</span>
                     </div>
                     <p class="entry-desc">How passwords should be stored, and how a login holds up when attackers replay leaked credentials at it.</p>
@@ -123,25 +170,17 @@
 
                 <article class="entry">
                     <div class="entry-top">
-                        <h2 class="entry-title">Mini WAF / Reverse Proxy</h2>
+                        <h3 class="entry-title">Mini WAF / Reverse Proxy</h3>
                         <span class="status">In progress</span>
                     </div>
                     <p class="entry-desc">A reverse proxy that inspects incoming requests and blocks common web attacks before they reach the app.</p>
                     <div class="tag-row"><span class="tag">Web security</span><span class="tag">HTTP</span></div>
                 </article>
 
-                <article class="entry">
-                    <div class="entry-top">
-                        <h2 class="entry-title">Log Analyzer and Anomaly Detector</h2>
-                        <span class="status">In progress</span>
-                    </div>
-                    <p class="entry-desc">Parses server logs and flags activity that looks out of the ordinary.</p>
-                    <div class="tag-row"><span class="tag">Detection</span><span class="tag">Logs</span></div>
-                </article>
 
                 <article class="entry">
                     <div class="entry-top">
-                        <h2 class="entry-title">Mini Intrusion Detection System (pcap)</h2>
+                        <h3 class="entry-title">Mini Intrusion Detection System (pcap)</h3>
                         <span class="status">In progress</span>
                     </div>
                     <p class="entry-desc">Reads packet captures and flags traffic that matches known attack patterns.</p>
@@ -150,7 +189,7 @@
 
                 <article class="entry">
                     <div class="entry-top">
-                        <h2 class="entry-title">File Integrity Monitor with a Merkle Tree</h2>
+                        <h3 class="entry-title">File Integrity Monitor with a Merkle Tree</h3>
                         <span class="status">In progress</span>
                     </div>
                     <p class="entry-desc">Watches a set of files and uses a Merkle tree of their hashes to pinpoint exactly what changed.</p>

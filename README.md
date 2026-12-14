@@ -1,6 +1,6 @@
 # Bismark Obuobi — Portfolio
 
-Personal site for Bismark Obuobi, software engineer, security engineer and cybersecurity analyst.
+Personal site for Bismark Obuobi, software engineer.
 Static HTML, CSS and vanilla JavaScript. No build step, no dependencies to install.
 
 Live at **[bismarkobuobi.com](https://bismarkobuobi.com)**.
