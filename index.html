@@ -61,20 +61,20 @@
             <p class="intro-role">Software engineer · Secure backends, distributed systems, application security</p>
 
             <p class="intro-text">
-                I build backend services, database-driven applications and security
-                tooling, mostly with TypeScript, Node.js and Python. I'm a BSc Information
-                Technology graduate of the University of Ghana, based in Accra.
+                I build secure backend services, REST APIs and distributed systems in
+                TypeScript, Node.js and PostgreSQL. I'm a BSc Information Technology
+                graduate of the University of Ghana, based in Accra.
             </p>
             <p class="intro-text">
-                I'm currently doing my national service as a software engineer at the
-                Criminal Investigation Department Headquarters of the Ghana Police Service,
-                supporting its institutional software systems and technology operations.
+                I shipped and run a live e-learning and payments platform for a client, and
+                I'm a software engineer on national service at CID Headquarters, Ghana
+                Police Service.
             </p>
 
             <div class="intro-links">
                 <a class="link" href="https://github.com/kev-69" target="_blank" rel="noopener noreferrer">GitHub</a>
                 <a class="link" href="https://www.linkedin.com/in/bismark-obuobi-5a473730a/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                <a class="link" href="docs/Bismark_Obuobi_Software_Engineer.pdf" target="_blank" rel="noopener">Résumé (PDF)</a>
+                <a class="link" href="docs/Bismark_Obuobi_Software_Engineer_CV.pdf" target="_blank" rel="noopener">Résumé (PDF)</a>
                 <a class="link" href="mailto:bismarkobuobi19@gmail.com">Email</a>
             </div>
         </div>
@@ -90,6 +90,22 @@
             <div class="entries">
                 <article class="entry">
                     <div class="entry-top">
+                        <h3 class="entry-title">Software engineer (contract) &middot; Nsroma Kweku Arhin</h3>
+                        <span class="status">Current</span>
+                    </div>
+                    <p class="micro">Nov 2026 &ndash; Present</p>
+                    <ul class="entry-points">
+                        <li>Architected and shipped a production e-learning and payments platform end to end in a TypeScript monorepo (Express 5, PostgreSQL/Drizzle, Next.js, React): 4 apps, 30 tables and 150+ REST endpoints, migrated from a no-code platform without downtime.</li>
+                        <li>Built mobile money and card payments on a Ghanaian provider with HMAC-SHA256 webhook verification, replay and duplicate protection, and Postgres locking that prevents overselling and double booking.</li>
+                        <li>Hardened auth and paid content: Argon2id passwords, required admin 2FA, audit-logged roles, CSRF and CORS controls, rate limits, AES-128 encrypted HLS video behind expiring HMAC links, and buyer-stamped PDFs.</li>
+                    </ul>
+                    <div class="entry-links">
+                        <a class="link" href="https://nsromaarhin.com" target="_blank" rel="noopener noreferrer">nsromaarhin.com</a>
+                    </div>
+                </article>
+
+                <article class="entry">
+                    <div class="entry-top">
                         <h3 class="entry-title">Software engineer (National Service) &middot; CID Headquarters, Ghana Police Service</h3>
                         <span class="status">Current</span>
                     </div>
@@ -99,42 +115,6 @@
                         <li>Designed and deployed 6 REST API services supporting 3 internal departmental applications, with RBAC, request validation and centralized audit logging.</li>
                         <li>Implemented automated testing, CI/CD pipelines, centralized logging and application monitoring to improve software quality and operational reliability.</li>
                     </ul>
-                </article>
-
-                <article class="entry">
-                    <div class="entry-top">
-                        <h3 class="entry-title">IT intern &middot; Amasaman Municipal Hospital</h3>
-                    </div>
-                    <p class="micro">Sep 2024 &ndash; Oct 2024</p>
-                    <ul class="entry-points">
-                        <li>Configured and troubleshot network settings and connectivity for hospital staff and devices.</li>
-                        <li>Supported network security measures protecting sensitive systems, endpoints and data.</li>
-                        <li>Provided technical support for Microsoft Office / Microsoft 365, desktop hardware and software.</li>
-                    </ul>
-                </article>
-
-                <article class="entry">
-                    <div class="entry-top">
-                        <h3 class="entry-title">Full-stack engineer &middot; Shaggysco Pharmacy</h3>
-                        <span class="status">Live</span>
-                    </div>
-                    <p class="micro">Client work &middot; Okaishie, Accra</p>
-                    <p class="entry-desc">
-                        Built the online storefront, staff dashboard and API for an
-                        over-the-counter chemist. Stock is derived from delivered batches and
-                        their expiry dates, so expired boxes stop counting on their own.
-                        Card, mobile money and cash-on-delivery checkout, with SMS updates.
-                    </p>
-                    <div class="tag-row">
-                        <span class="tag">React</span>
-                        <span class="tag">TypeScript</span>
-                        <span class="tag">Express</span>
-                        <span class="tag">Prisma</span>
-                        <span class="tag">PostgreSQL</span>
-                    </div>
-                    <div class="entry-links">
-                        <a class="link" href="https://shaggyscopharmacy.com" target="_blank" rel="noopener noreferrer">shaggyscopharmacy.com</a>
-                    </div>
                 </article>
             </div>
         </div>
@@ -194,8 +174,8 @@
                 <div><dt>Backend</dt><dd>Node.js, Express.js, REST API design, distributed systems, concurrency</dd></div>
                 <div><dt>Frontend &amp; mobile</dt><dd>React, Next.js, React Native (Expo), HTML/CSS</dd></div>
                 <div><dt>Databases</dt><dd>PostgreSQL, MySQL, Redis</dd></div>
-                <div><dt>Infrastructure</dt><dd>Docker, Linux server administration, Raspberry Pi self-hosting, Git, GitHub</dd></div>
-                <div><dt>Security</dt><dd>RBAC, MFA, encryption, audit logging and analysis, network security, intrusion detection, threat detection, vulnerability management, CVSS v3.1, threat modeling, OWASP Top 10</dd></div>
+                <div><dt>Infrastructure</dt><dd>Docker, Linux server administration, Cloudflare, Nginx/Traefik, Git, Claude Code</dd></div>
+                <div><dt>Security</dt><dd>RBAC, MFA, encryption, audit logging and analysis, network security, intrusion detection, threat modeling and detection, OWASP Top 10</dd></div>
             </dl>
         </div>
     </section>
