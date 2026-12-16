@@ -1,8 +1,8 @@
-I host websites for a handful of small businesses on my own VPS, and chasing monthly payments by hand was turning into a part-time job. So I built **billing-api**: it bills each client on the 28th by SMS and email, takes Mobile Money or card payments through Paystack, sends reminders, and alerts me when someone falls two months behind. Real clients pay real cedis through it.
+I host websites for a handful of small businesses on my own VPS, and chasing monthly payments by hand was turning into a part-time job. So I built **billo bills each client on the 28th by SMS and email, takes Mobile Money or card payments through Paystack, sends reminders, and alerts me when someone falls two months behind. Real clients pay real cedis through it.
 
 Most of the decisions that mattered came down to **not trusting things**: the network, the webhook, the payment provider's numbers, and my own assumptions.
 
-> **Code:** [github.com/kev-69/billing-api](https://github.com/kev-69/billing-api) · **Threat model:** [SECURITY.md](https://github.com/kev-69/billing-api/blob/main/SECURITY.md)
+> **Code:** [github.com/kev-69/billos://github.com/kev-69/billo)billo model:** [SECURITY.md](https://github.com/kev-69/billo/blob/mbilloY.md)
 
 ## Exactly once
 
